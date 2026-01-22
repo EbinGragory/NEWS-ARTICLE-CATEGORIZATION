@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Tennis player wins grand slam tournament in straight sets",
+    "category": "Sports"
+  },
+  {
+    "text": "New tax legislation proposed to fund infrastructure projects",
+    "predictedCategory": "Politics"
+  },
+  {
+    "text": "Tech startup develops AI-powered personal assistant app",
+    "category": "Technology"
+  },
+  {
+    "text": "Retail chain posts strongest quarterly growth in five years",
+    "predictedCategory": "Business"
+  },
+  {
+    "text": "Hollywood blockbuster sets new opening weekend box office record",
+    "category": "Entertainment"
+  },
+  {
+    "text": "Olympic committee selects host city for 2032 summer games",
+    "predictedCategory": "Sports"
+  },
+  {
+    "text": "State legislature passes bill to increase minimum wage",
+    "category": "Politics"
+  },
+  {
+    "text": "Social media platform introduces new privacy protection features",
+    "predictedCategory": "Technology"
+  },
+  {
+    "text": "Automotive manufacturer recalls vehicles over safety concerns",
+    "category": "Business"
+  },
+  {
+    "text": "Musician releases highly anticipated album to critical praise",
+    "predictedCategory": "Entertainment"
+  }
+]

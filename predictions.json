@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Cricket team wins final match",
+    "predictedCategory": "Sports"
+  },
+  {
+    "text": "Government introduces digital economy reforms",
+    "predictedCategory": "Politics"
+  },
+  {
+    "text": "Shares fall sharply in stock market",
+    "predictedCategory": "Business"
+  },
+  {
+    "text": "Latest smartphone with AI features launched",
+    "predictedCategory": "Technology"
+  },
+  {
+    "text": "New movie earns record opening day collection",
+    "predictedCategory": "Entertainment"
+  }
+]

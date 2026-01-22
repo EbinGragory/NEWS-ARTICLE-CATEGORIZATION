@@ -1,0 +1,34 @@
+[
+  {
+    "text": "The football team scored a winning goal in the final minutes of the match",
+    "category": "Sports"
+  },
+  {
+    "text": "New legislation passed to improve healthcare access for all citizens",
+    "category": "Politics"
+  },
+  {
+    "text": "Tech company announces breakthrough in artificial intelligence research",
+    "category": "Technology"
+  },
+  {
+    "text": "Stock market reaches new highs as economy shows strong growth",
+    "category": "Business"
+  },
+  {
+    "text": "Popular actor wins award for outstanding performance in latest film",
+    "category": "Entertainment"
+  },
+  {
+    "text": "National team prepares for international championship competition",
+    "category": "Sports"
+  },
+  {
+    "text": "Government unveils plan to reduce carbon emissions by 2030",
+    "category": "Politics"
+  },
+  {
+    "text": "Startup develops innovative app to revolutionize food delivery",
+    "category": "Technology"
+  }
+]
